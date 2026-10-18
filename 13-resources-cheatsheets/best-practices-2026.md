@@ -1,4 +1,4 @@
-# OAuth 2.0 Best Practices — 2025 Reference Edition
+# OAuth 2.0 Best Practices — 2026 Reference Edition
 
 > Filename retained for repository continuity. For current decisions, use the newest applicable security standards and provider documentation.
 
