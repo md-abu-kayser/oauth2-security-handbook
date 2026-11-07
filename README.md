@@ -14,9 +14,6 @@
   <a href="https://www.rfc-editor.org/rfc/rfc9700.html">
     <img src="https://img.shields.io/badge/IETF-RFC%209700-0b7285?style=for-the-badge&logo=ietf&logoColor=white" alt="IETF RFC 9700" />
   </a>
-  <a href="https://github.com/md-abu-kayser/oauth2-security-handbook">
-    <img src="https://img.shields.io/badge/Content-Markdown-334155?style=for-the-badge&logo=markdown&logoColor=white" alt="Markdown Documentation" />
-  </a>
 </p>
 
 <p align="center">
