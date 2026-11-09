@@ -11,9 +11,6 @@
   <a href="https://openid.net/connect/">
     <img src="https://img.shields.io/badge/OpenID%20Connect-Identity%20Layer-7c3aed?style=for-the-badge&logo=openid&logoColor=white" alt="OpenID Connect" />
   </a>
-  <a href="https://www.rfc-editor.org/rfc/rfc9700.html">
-    <img src="https://img.shields.io/badge/IETF-RFC%209700-0b7285?style=for-the-badge&logo=ietf&logoColor=white" alt="IETF RFC 9700" />
-  </a>
 </p>
 
 <p align="center">
