@@ -5,15 +5,6 @@
 </p>
 
 <p align="center">
-  <a href="https://oauth.net/2/">
-    <img src="https://img.shields.io/badge/OAuth%202.0-Security%20First-1f6feb?style=for-the-badge&logo=auth0&logoColor=white" alt="OAuth 2.0 Security First" />
-  </a>
-  <a href="https://openid.net/connect/">
-    <img src="https://img.shields.io/badge/OpenID%20Connect-Identity%20Layer-7c3aed?style=for-the-badge&logo=openid&logoColor=white" alt="OpenID Connect" />
-  </a>
-</p>
-
-<p align="center">
   <a href="https://github.com/md-abu-kayser/oauth2-security-handbook/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License" />
   </a>
