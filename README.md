@@ -8,9 +8,6 @@
   <a href="https://github.com/md-abu-kayser/oauth2-security-handbook/blob/main/LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-475569?style=flat-square" alt="MIT License" />
   </a>
-  <a href="https://github.com/md-abu-kayser/oauth2-security-handbook">
-    <img src="https://img.shields.io/github/repo-size/md-abu-kayser/oauth2-security-handbook?style=flat-square" alt="Repository Size" />
-  </a>
 </p>
 
 ---
